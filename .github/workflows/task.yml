@@ -8,7 +8,7 @@ on:
   schedule:
     - cron: '47 */3 * * *'
 
-# 关键：给 GITHUB_TOKEN 写权限
+# 关键：给 GITHUB_TOKEN 写权限，否则 push / 创建 release 会 403
 permissions:
   contents: write
 
@@ -25,13 +25,18 @@ jobs:
       - name: Check Update
         run: python fetch.py
 
-      # 建议：确认 fetch.py 已把版本号写入 GITHUB_ENV，这里做一次判空
-      - name: Validate latest_version
+      # fetch.py 不写 GITHUB_ENV，版本号在 data.json 里，这里导出 Stable x64 的版本号
+      - name: Export latest_version
         run: |
-          if [ -z "${{ env.latest_version }}" ]; then
-            echo "latest_version is empty, check fetch.py writes it to \$GITHUB_ENV"
+          VERSION=$(python -c "import json;d=json.load(open('data.json'));print(d.get('msedge-stable-win-x64',{}).get('version',''))")
+          if [ -z "$VERSION" ]; then
+            echo "ERROR: 无法从 data.json 获取 Stable x64 版本号"
+            echo "可用的键:"
+            python -c "import json;print('\n'.join(json.load(open('data.json')).keys()))"
             exit 1
           fi
+          echo "latest_version=$VERSION" >> $GITHUB_ENV
+          echo "导出 latest_version=$VERSION"
 
       - name: Download Latest Stable Releases
         run: python download.py
