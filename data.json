@@ -25,7 +25,7 @@
     },
     "msedge-stable-win-x86": {
         "file_name": "MicrosoftEdge_X86_159.0.4402.78.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7b5efee-9cd9-4f89-a410-e664a2493d39?P1=1798506108&P2=404&P3=2&P4=Y56DkOPCk06ItlFcDCsSr3yc3MzPekCsHIiIK7wiTFhJUZsh2zHfWNNoaDtXRvHaZP%2bX6hCEHpZkPJB6DWEqRw%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7b5efee-9cd9-4f89-a410-e664a2493d39?P1=1798854500&P2=404&P3=2&P4=JJlhjPxdnGTOTT6UL04qdtQvvd8shFfn3kReuosCBjJRppwH1Ao7LRekrl41bSPinkOgoK63U72krgDh3%2fAAgg%3d%3d",
         "size_in_bytes": 243984760,
         "Sha1": "5g3iMhYy517EfFmWEsPHr5bbID4=",
         "Sha256": "d6d2eba24b6cd976318eb28480d376ce0d386a15cc5557c24ab6ecd9ac220818",
@@ -33,7 +33,7 @@
     },
     "msedge-stable-win-x64": {
         "file_name": "MicrosoftEdge_X64_159.0.4402.78.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798506108&P2=404&P3=2&P4=WE0fjUAI3zj%2f3JqD03aoG6trel16WwpP%2bizm7ZlGYLPi8qluRSURig1xAg23SSSDVto9YMFk5lD9%2bOZmDNByQg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798854501&P2=404&P3=2&P4=kjDV50AF2oG6YIkZ9Wo582x68e95H2j5ChIqwOvNHPtsaTmAF87ik%2ba0o5cuyk5kq9739iZvsP8uBZ12Qt%2fDWQ%3d%3d",
         "size_in_bytes": 287353680,
         "Sha1": "PI6T+ltI45EGTS1j7Sbhw0L5vbM=",
         "Sha256": "92c25d6bdad39adffa6c8d92028a78451fb3c8914d6c249a67a7320b4f5cbbac",
@@ -41,7 +41,7 @@
     },
     "msedge-stable-win-ARM64": {
         "file_name": "MicrosoftEdge_ARM64_159.0.4402.78.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/047ffe30-e132-4f19-882b-509c0f514a67?P1=1798506108&P2=404&P3=2&P4=Xmroe3rBRz9fCGDblkHIoWEFlgQF1sHeqSe0rd2Bzss0CMJXTdI8qPWroIQWk4CAzPcWWUA3jhuoytPqEZKWIg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/047ffe30-e132-4f19-882b-509c0f514a67?P1=1798854502&P2=404&P3=2&P4=JYrh0dTF92nmuziUFANeBKmnuazBVEpFLBmdpG%2b7uCEZRGwi9UfRMGP5tjGr6mUxrO2XjhLFd2oeISij9mgLRA%3d%3d",
         "size_in_bytes": 276838736,
         "Sha1": "iI2FJeN+UCP4+ZmWV08EMNIVQDw=",
         "Sha256": "99fca55900827e83012f7c1ec198d0271acb4131f32c688760ed6e01e9a34f66",

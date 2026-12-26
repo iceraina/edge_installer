@@ -16,9 +16,9 @@ Stable release archive: https://github.com/Bush2021/edge_installer/releases
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `159.0.4402.78` | 232.68 MB | `d6d2eba24b6cd976...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7b5efee-9cd9-4f89-a410-e664a2493d39?P1=1798506108&P2=404&P3=2&P4=Y56DkOPCk06ItlFcDCsSr3yc3MzPekCsHIiIK7wiTFhJUZsh2zHfWNNoaDtXRvHaZP%2bX6hCEHpZkPJB6DWEqRw%3d%3d) |
-| **x64** | `159.0.4402.78` | 274.04 MB | `92c25d6bdad39adf...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798506108&P2=404&P3=2&P4=WE0fjUAI3zj%2f3JqD03aoG6trel16WwpP%2bizm7ZlGYLPi8qluRSURig1xAg23SSSDVto9YMFk5lD9%2bOZmDNByQg%3d%3d) |
-| **ARM64** | `159.0.4402.78` | 264.01 MB | `99fca55900827e83...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/047ffe30-e132-4f19-882b-509c0f514a67?P1=1798506108&P2=404&P3=2&P4=Xmroe3rBRz9fCGDblkHIoWEFlgQF1sHeqSe0rd2Bzss0CMJXTdI8qPWroIQWk4CAzPcWWUA3jhuoytPqEZKWIg%3d%3d) |
+| **x86** | `159.0.4402.78` | 232.68 MB | `d6d2eba24b6cd976...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7b5efee-9cd9-4f89-a410-e664a2493d39?P1=1798854500&P2=404&P3=2&P4=JJlhjPxdnGTOTT6UL04qdtQvvd8shFfn3kReuosCBjJRppwH1Ao7LRekrl41bSPinkOgoK63U72krgDh3%2fAAgg%3d%3d) |
+| **x64** | `159.0.4402.78` | 274.04 MB | `92c25d6bdad39adf...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798854501&P2=404&P3=2&P4=kjDV50AF2oG6YIkZ9Wo582x68e95H2j5ChIqwOvNHPtsaTmAF87ik%2ba0o5cuyk5kq9739iZvsP8uBZ12Qt%2fDWQ%3d%3d) |
+| **ARM64** | `159.0.4402.78` | 264.01 MB | `99fca55900827e83...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/047ffe30-e132-4f19-882b-509c0f514a67?P1=1798854502&P2=404&P3=2&P4=JYrh0dTF92nmuziUFANeBKmnuazBVEpFLBmdpG%2b7uCEZRGwi9UfRMGP5tjGr6mUxrO2XjhLFd2oeISij9mgLRA%3d%3d) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
