@@ -96,12 +96,12 @@
         "version": "161.0.4465.0"
     },
     "msedge-canary-win-x86": {
-        "file_name": "MicrosoftEdge_X86_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/74257277-07e9-4895-b68f-0c7f4ee217f0?P1=1799006727&P2=404&P3=2&P4=NZKPjMkEyCMsRUmBpxtEOw1DiSNnXRsaD77sgMZtE1BsCJJyPxU7nznOhkuCcP10c9%2bvQYOQgRIUKY7pBkmH2g%3d%3d",
-        "size_in_bytes": 193386848,
-        "Sha1": "lpe0wtu3FWUdw6nIOUVkJlwKk+A=",
-        "Sha256": "5f9e5dcc505907ef955de382c9463ed8a1826e349d20de6213e100ba5df7d578",
-        "version": "162.0.4482.0"
+        "file_name": "MicrosoftEdge_X86_162.0.4493.0.exe",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/4e64c434-ae02-47d7-b184-0880ddbde705?P1=1799103683&P2=404&P3=2&P4=MvnJBHkU61Y7ZfflpIuAM%2fpSFJPp8ia%2fN9J%2bmbAnz3sN%2bNd7uhO6TmD165J64kCZ5I5dHDgTNc%2bWVpfcKW92Kg%3d%3d",
+        "size_in_bytes": 193795936,
+        "Sha1": "7dvX8THHprXQnvdMt/JT4vIjuzY=",
+        "Sha256": "cfd93270c22bb78edc6a2a3a67e43e423b2982be0f48d032699fa2928374c5bc",
+        "version": "162.0.4493.0"
     },
     "msedge-canary-win-x64": {
         "file_name": "MicrosoftEdge_X64_162.0.4482.0.exe",
@@ -112,11 +112,11 @@
         "version": "162.0.4482.0"
     },
     "msedge-canary-win-ARM64": {
-        "file_name": "MicrosoftEdge_ARM64_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/801b79d5-5f33-4b7a-ba6f-142149cf19db?P1=1799006727&P2=404&P3=2&P4=I886cmm0BrTyhoMiZ%2bK6%2bVbNaGypj%2fvKNGWzJmY88z7G1oLGaY6UHWHB%2buMGoW%2fAKPvA1LhLyAZ%2fDxFwYzZA5Q%3d%3d",
-        "size_in_bytes": 280852832,
-        "Sha1": "kpN0MxVjtTKoix7zxZTex3nW8bI=",
-        "Sha256": "a375ee15147d6ee967a0e500d0e1540bbf49b3475b9d6ae9f92b0b9878187df1",
-        "version": "162.0.4482.0"
+        "file_name": "MicrosoftEdge_ARM64_162.0.4493.0.exe",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/449a1fa2-6ef5-4fa7-b1ea-d421ae01b079?P1=1799103684&P2=404&P3=2&P4=awuWCgQJpdIb1wxxHCItRYWh29kylE7TTAbs5zMEJWIaZbal8UbiG0a4REhVIK55jW9Fb4yPUbps9dIJ7rMqkw%3d%3d",
+        "size_in_bytes": 282270600,
+        "Sha1": "EOQWWTdyUATlEuPDbkOyoeBVtFE=",
+        "Sha256": "a0fb10f1c61596d94e078397d70c91e3f31b72a851aa8929d6b787057231abb5",
+        "version": "162.0.4493.0"
     }
 }
